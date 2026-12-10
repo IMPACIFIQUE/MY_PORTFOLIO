@@ -14,6 +14,12 @@ export default function TechUniverse() {
           <p className="tech-universe__subtitle">
             Technologies I use to build modern web applications.
           </p>
+
+          <div className="tech-universe__divider" aria-hidden="true">
+            <span className="tech-universe__divider-line" />
+            <span className="tech-universe__divider-gem" />
+            <span className="tech-universe__divider-line" />
+          </div>
         </header>
 
         <div className="tech-logo-grid">
