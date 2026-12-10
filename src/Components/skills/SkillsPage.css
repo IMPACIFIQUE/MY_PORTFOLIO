@@ -141,6 +141,9 @@
   border-radius: 22px;
   background:
     radial-gradient(
+        125% 100% at 50% 0%,
+        rgba(139, 92, 246, 0.28),
+        transparent 58%
   text-align: center;
   cursor: default;
   will-change: transform;
