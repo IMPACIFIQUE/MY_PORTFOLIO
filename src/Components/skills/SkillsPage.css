@@ -109,6 +109,9 @@
     90deg,
     rgba(196, 132, 252, 0.55),
     transparent
+  );
+}
+
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
