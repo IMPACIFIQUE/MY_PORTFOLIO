@@ -18,4 +18,3 @@ export default function TechLogo({ tech }) {
     </motion.div>
   );
 }
-// added line
