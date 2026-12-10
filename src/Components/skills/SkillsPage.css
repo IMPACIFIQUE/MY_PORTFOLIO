@@ -54,9 +54,8 @@
 .tech-universe__title {
   display: inline-block;
   margin: 0;
-  color: transparent;
+  color: #f8f5ff;
   font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
-  font-size: clamp(2rem, 4vw, 3.15rem);
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: -0.035em;
