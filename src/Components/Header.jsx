@@ -188,7 +188,7 @@ export default function Header() {
             onClick={() => setMenuOpen(false)}
           >
             <span className="brand-mark" aria-hidden="true">
-              P
+              I
             </span>
             <span className="brand-name">Pacifique</span>
           </a>
