@@ -97,6 +97,9 @@
 .tech-universe__divider-line {
   width: 48px;
   height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
