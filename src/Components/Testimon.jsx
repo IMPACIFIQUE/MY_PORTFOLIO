@@ -1,4 +1,3 @@
-import React from 'react';
 import "./Testimon.css";
 
 export default function Testimon() {
@@ -52,11 +51,8 @@ export default function Testimon() {
     </div>
   );
 }
-<<<<<<< HEAD
 // Purpose: module documentation
 // Note: reviewed for clarity
 // Format: normalized spacing
 // Structure: annotated
-=======
 // added line
->>>>>>> origin/main

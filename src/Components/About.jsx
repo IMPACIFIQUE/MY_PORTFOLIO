@@ -1,4 +1,3 @@
-import React from "react";
 import "./About.css";
 
 export default function About() {
@@ -95,11 +94,8 @@ export default function About() {
     </div>
   );
 }
-<<<<<<< HEAD
 // Purpose: module documentation
 // Note: reviewed for clarity
 // Format: normalized spacing
 // Structure: annotated
-=======
 // added line
->>>>>>> origin/main
