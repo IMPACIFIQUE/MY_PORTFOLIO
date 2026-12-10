@@ -9,6 +9,7 @@ export default function TechUniverse() {
         <header className="tech-universe__header">
           <h2 id="tech-universe-title" className="tech-universe__title">
             My Tech{" "}
+            <span className="tech-universe__title-accent">Universe</span>
           </h2>
           <p className="tech-universe__subtitle">
             Technologies I use to build modern web applications.
