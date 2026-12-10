@@ -36,6 +36,9 @@
     ),
     url("../../assets/skill.png");
   background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  isolation: isolate;
 }
 
 .tech-universe__inner {
