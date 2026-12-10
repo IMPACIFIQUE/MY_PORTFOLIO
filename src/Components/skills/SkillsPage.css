@@ -124,8 +124,7 @@
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: clamp(28px, 4vw, 52px) clamp(16px, 2.5vw, 28px);
-  margin-top: clamp(42px, 6vw, 70px);
+  gap: clamp(14px, 1.8vw, 22px);
 }
 
 .tech-logo {
