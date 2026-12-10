@@ -1,7 +1,7 @@
 import TechLogo from "./TechLogo.jsx";
 import { techLogos } from "./skillsData.js";
 
-// The dark slate top panel with the logo grid.
+// The showcase panel with the tech logo grid.
 export default function TechUniverse() {
   return (
     <section className="tech-universe" aria-labelledby="tech-universe-title">
