@@ -118,6 +118,9 @@
   border-radius: 1px;
   background: #BD1DFE;
   box-shadow: 0 0 12px #201a22;
+  transform: rotate(45deg);
+}
+
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
