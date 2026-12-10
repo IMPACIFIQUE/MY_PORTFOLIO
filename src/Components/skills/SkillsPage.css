@@ -100,6 +100,9 @@
   background: linear-gradient(
     90deg,
     transparent,
+    rgba(196, 132, 252, 0.55)
+  );
+}
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
