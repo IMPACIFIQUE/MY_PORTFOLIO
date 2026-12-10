@@ -94,6 +94,9 @@
   margin-top: 18px;
 }
 
+.tech-universe__divider-line {
+  width: 48px;
+  height: 1px;
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
