@@ -37,7 +37,6 @@ export default function App() {
     </>
   );
 }
-<<<<<<< HEAD
 // Purpose: module documentation
 // Note: reviewed for clarity
 // Format: normalized spacing
@@ -47,6 +46,4 @@ export default function App() {
 // Composition: assembles providers and routes
 // Theme: applies global styles at root
 // Sanity: root renders without crashing
-=======
 // added line
->>>>>>> origin/main
