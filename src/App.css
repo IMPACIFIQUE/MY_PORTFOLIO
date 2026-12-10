@@ -50,13 +50,9 @@ body {
 }
 
 #home {
-
-  background-color: #060110;
-  background-image: 
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    radial-gradient(circle at 50% 60%, rgba(168, 85, 247, 0.15), transparent 80%); 
-  background-size: 40px 40px, 40px 40px, auto;
+  /* The artwork background lives in Home.css so it can be layered with the
+     readability overlays. This is only the base colour behind it. */
+  background-color: #05010f;
 }
 
 #about,
