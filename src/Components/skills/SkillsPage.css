@@ -135,6 +135,9 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
+  min-height: clamp(124px, 9.4vw, 138px);
+  padding: 18px 12px 16px;
+  border: 1.5px solid transparent;
   text-align: center;
   cursor: default;
   will-change: transform;
