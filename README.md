@@ -1,15 +1,10 @@
 # MY_PORTFOLIO
 
-A personal portfolio website built with React and Vite, showcasing my work as a
-Full-Stack Developer.
+My personal portfolio website as a Full-Stack Developer, built with React, Vite, React Router and Framer Motion.
 
-## Tech Stack
+## Status
 
-- React 18
-- Vite
-- React Router
-- Framer Motion
-- Plain CSS with a custom design system
+Currently hosted in development mode.
 
 ## Sections
 
@@ -45,3 +40,13 @@ Visit the portfolio to see the projects and get in touch.
 <!-- Structure: annotated -->
 <!-- Sanity: verified -->
 <!-- added line -->
+=======
+Home, About, Skills, Projects, Testimonials, Contact
+
+## Run it
+
+    npm install
+    npm run dev
+
+Then open http://localhost:5173.
+
