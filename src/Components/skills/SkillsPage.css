@@ -70,6 +70,8 @@
     #e9d5ff 0%,
     #c084fc 28%,
     #a855f7 58%,
+    #d946ef 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -78,7 +80,6 @@
 .tech-universe__subtitle {
   max-width: 620px;
   margin: 14px auto 0;
-  color: var(--text-muted);
   font-size: clamp(0.95rem, 1.2vw, 1.05rem);
   font-weight: 400;
   line-height: 1.65;
