@@ -112,6 +112,9 @@
   );
 }
 
+.tech-universe__divider-gem {
+  width: 10px;
+  height: 10px;
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
