@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 
-// A single logo in the "My Tech Universe" grid.
-// It is grey by default and gets its brand color on hover.
+// A single logo card in the "My Tech Universe" grid.
 export default function TechLogo({ tech }) {
   const Icon = tech.icon;
 
