@@ -24,7 +24,8 @@
 
 .tech-universe {
   position: relative;
-    clamp(58px, 8vw, 88px);
+  padding: clamp(108px, 11vw, 140px) clamp(20px, 5vw, 64px)
+    clamp(52px, 7vw, 72px);
   background-color: #070212;
   background-image:
     radial-gradient(110% 80% at 82% 18%, rgba(109, 40, 217, 0.38), transparent 62%),
