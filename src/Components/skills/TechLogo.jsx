@@ -9,7 +9,7 @@ export default function TechLogo({ tech }) {
       className="tech-logo"
       style={{ "--brand-color": tech.color }}
       whileHover={{ y: -5 }}
-      transition={{ type: "spring", stiffness: 260, damping: 18 }}
+      transition={{ type: "spring", stiffness: 260, damping: 20 }}
     >
       <span className="tech-logo__icon">
         <Icon aria-hidden="true" focusable="false" />
