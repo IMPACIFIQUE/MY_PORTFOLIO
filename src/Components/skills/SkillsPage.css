@@ -1,6 +1,4 @@
 
-/* App.jsx wraps this page in <section id="skills" className="section">.
-   Remove the default section padding so the page can be full-width. */
 #skills.section {
   display: block;
   min-height: 0;
@@ -26,7 +24,6 @@
 
 .tech-universe {
   position: relative;
-  padding: clamp(118px, 13vw, 160px) clamp(20px, 5vw, 64px)
     clamp(58px, 8vw, 88px);
   background-color: #070212;
   background-image:
