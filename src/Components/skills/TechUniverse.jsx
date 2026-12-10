@@ -8,7 +8,7 @@ export default function TechUniverse() {
       <div className="tech-universe__inner">
         <header className="tech-universe__header">
           <h2 id="tech-universe-title" className="tech-universe__title">
-            My Tech Universe
+            My Tech{" "}
           </h2>
           <p className="tech-universe__subtitle">
             Technologies I use to build modern web applications.
