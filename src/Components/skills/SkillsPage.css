@@ -64,6 +64,9 @@
 }
 
 .tech-universe__title-accent {
+  color: transparent;
+  background: linear-gradient(
+    100deg,
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
