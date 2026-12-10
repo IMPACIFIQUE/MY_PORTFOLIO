@@ -144,6 +144,9 @@
         125% 100% at 50% 0%,
         rgba(139, 92, 246, 0.28),
         transparent 58%
+      )
+      padding-box,
+    linear-gradient(180deg, #1c103b 0%, #0b0522 100%) padding-box,
   text-align: center;
   cursor: default;
   will-change: transform;
