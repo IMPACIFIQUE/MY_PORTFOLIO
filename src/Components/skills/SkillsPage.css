@@ -80,11 +80,14 @@
 .tech-universe__subtitle {
   max-width: 620px;
   margin: 14px auto 0;
+  color: #d8d0e8;
   font-size: clamp(0.95rem, 1.2vw, 1.05rem);
   font-weight: 400;
   line-height: 1.65;
 }
 
+.tech-universe__divider {
+  display: flex;
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
