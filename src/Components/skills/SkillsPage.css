@@ -91,6 +91,9 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
+  margin-top: 18px;
+}
+
 .tech-logo-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
