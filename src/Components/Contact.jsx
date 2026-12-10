@@ -40,7 +40,7 @@ export default function Contact() {
             </div>
             <div className="contact-detail-item">
               <span className="detail-label">GitHub:</span>
-              <span className="detail-value">PACIFIQUE_VIBUCODER</span>
+              <span className="detail-value">IMPACIFIQUE</span>
             </div>
              <div className="contact-detail-item">
               <span className="detail-label">Location:</span>
