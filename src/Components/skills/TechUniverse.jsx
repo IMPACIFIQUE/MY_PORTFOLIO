@@ -31,4 +31,3 @@ export default function TechUniverse() {
     </section>
   );
 }
-// added line
