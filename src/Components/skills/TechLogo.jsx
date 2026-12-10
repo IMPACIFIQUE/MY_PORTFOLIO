@@ -8,7 +8,7 @@ export default function TechLogo({ tech }) {
     <motion.div
       className="tech-logo"
       style={{ "--brand-color": tech.color }}
-      whileHover={{ y: -8, scale: 1.06 }}
+      whileHover={{ y: -5 }}
       transition={{ type: "spring", stiffness: 260, damping: 18 }}
     >
       <span className="tech-logo__icon">
