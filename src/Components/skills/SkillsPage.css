@@ -214,7 +214,7 @@
   display: grid;
   place-items: center;
   width: clamp(52px, 4.8vw, 68px);
-  height: clamp(48px, 4.5vw, 66px);
+  height: clamp(52px, 4.8vw, 68px);
   color: #b9a6dc;
   opacity: 0.45;
   filter: grayscale(1);
