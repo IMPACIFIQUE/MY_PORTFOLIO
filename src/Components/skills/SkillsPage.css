@@ -218,7 +218,6 @@
   color: var(--brand-color);
   filter: drop-shadow(0 8px 14px rgba(2, 0, 12, 0.55));
   transition: filter 0.3s ease, transform 0.3s ease;
-  transition: color 0.3s ease, opacity 0.3s ease, filter 0.3s ease;
 }
 
 .tech-logo__icon svg {
@@ -227,7 +226,6 @@
 }
 
 .tech-logo__name {
-  color: #b9a6dc;
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.01em;
