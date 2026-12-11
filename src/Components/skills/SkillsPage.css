@@ -184,6 +184,8 @@
     #7c3aed 100%
   );
   -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
 }
 
 .tech-logo__icon {
