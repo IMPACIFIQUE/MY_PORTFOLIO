@@ -408,6 +408,8 @@
   .tech-logo {
     min-height: 124px;
     padding: 16px 10px 14px;
+    border-radius: 18px;
+  }
   }
 
   .tech-logo__name {
