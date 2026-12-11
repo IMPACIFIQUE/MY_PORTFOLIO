@@ -227,7 +227,7 @@
 
 .tech-logo__name {
   position: relative;
-  font-weight: 600;
+  z-index: 1;
   letter-spacing: 0.01em;
   transition: color 0.3s ease;
 }
