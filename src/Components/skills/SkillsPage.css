@@ -153,6 +153,9 @@
         rgba(168, 85, 247, 0.75) 26%,
         rgba(109, 40, 217, 0.45) 58%,
         rgba(59, 7, 100, 0.55) 100%
+      )
+      border-box;
+  box-shadow:
   text-align: center;
   cursor: default;
   will-change: transform;
