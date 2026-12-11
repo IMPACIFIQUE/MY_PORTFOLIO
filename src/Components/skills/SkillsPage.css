@@ -209,6 +209,8 @@
 }
 
 .tech-logo__icon {
+  position: relative;
+  z-index: 1;
   display: grid;
   place-items: center;
   width: clamp(48px, 4.5vw, 66px);
