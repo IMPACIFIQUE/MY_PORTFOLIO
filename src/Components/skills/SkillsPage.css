@@ -171,6 +171,9 @@
 }
 
 .tech-logo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
 .tech-logo__icon {
