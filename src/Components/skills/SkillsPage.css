@@ -237,7 +237,7 @@
 }
 
 .tech-logo:hover .tech-logo__icon {
-  color: var(--brand-color);
+  filter: drop-shadow(0 0 16px var(--brand-color));
   opacity: 1;
   filter: grayscale(0);
 }
