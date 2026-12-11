@@ -239,11 +239,9 @@
 .tech-logo:hover .tech-logo__icon {
   filter: drop-shadow(0 0 16px var(--brand-color));
   transform: translateY(-1px) scale(1.06);
-  filter: grayscale(0);
 }
 
 .tech-logo:hover .tech-logo__name {
-  color: #ede7fb;
 }
 
 /* --------------------- Skill cards ------------------------ */
