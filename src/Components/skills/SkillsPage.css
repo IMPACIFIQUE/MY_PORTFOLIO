@@ -165,6 +165,9 @@
   isolation: isolate;
   backdrop-filter: blur(10px);
   will-change: transform;
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
 }
 
 .tech-logo__icon {
