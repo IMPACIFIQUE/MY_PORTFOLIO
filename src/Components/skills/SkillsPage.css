@@ -406,6 +406,8 @@
   }
 
   .tech-logo {
+    min-height: 124px;
+    padding: 16px 10px 14px;
   }
 
   .tech-logo__name {
