@@ -392,6 +392,8 @@
 @media (max-width: 640px) {
   .tech-universe {
     padding-top: 104px;
+    padding-bottom: 48px;
+  }
   }
 
   .tech-logo-grid {
