@@ -401,7 +401,7 @@
 
   .tech-logo-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin-top: 38px;
+    gap: 12px;
   }
 
   .tech-logo__name {
