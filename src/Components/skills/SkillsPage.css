@@ -215,7 +215,7 @@
   place-items: center;
   width: clamp(52px, 4.8vw, 68px);
   height: clamp(52px, 4.8vw, 68px);
-  color: #b9a6dc;
+  color: var(--brand-color);
   opacity: 0.45;
   filter: grayscale(1);
   transition: color 0.3s ease, opacity 0.3s ease, filter 0.3s ease;
