@@ -170,6 +170,9 @@
     transform 0.3s ease;
 }
 
+.tech-logo::before {
+}
+
 .tech-logo__icon {
   display: grid;
   place-items: center;
