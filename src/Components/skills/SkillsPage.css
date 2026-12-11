@@ -226,7 +226,7 @@
 }
 
 .tech-logo__name {
-  font-size: 0.82rem;
+  position: relative;
   font-weight: 600;
   letter-spacing: 0.01em;
   transition: color 0.3s ease;
