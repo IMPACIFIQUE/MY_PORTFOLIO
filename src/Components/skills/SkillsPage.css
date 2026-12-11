@@ -228,6 +228,8 @@
 .tech-logo__name {
   position: relative;
   z-index: 1;
+  color: #ffffff;
+  font-size: clamp(0.86rem, 1.05vw, 0.95rem);
   letter-spacing: 0.01em;
   transition: color 0.3s ease;
 }
