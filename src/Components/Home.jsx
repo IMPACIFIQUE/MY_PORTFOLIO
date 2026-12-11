@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./Home.css";
 import Counter from "./Counter.jsx";
-import portrait from "../assets/pc.png";
+import portrait from "../assets/profile.png";
 
 const ROLES = [
   "Full-Stack Developer",
@@ -15,107 +15,6 @@ const STATS = [
   { icon: "fa-solid fa-briefcase", tone: "pink", end: 5, suffix: "+", label: "Live Projects" },
   { icon: "fa-solid fa-code", tone: "violet", end: 100, suffix: "%", label: "Clean Code" },
 ];
-
-const TECH = [
-  { key: "react", name: "React", className: "chip-react" },
-  { key: "vue", name: "Vue.js", className: "chip-vue" },
-  { key: "js", name: "JavaScript", className: "chip-js" },
-  { key: "node", name: "Node.js", className: "chip-node" },
-  { key: "php", name: "PHP", className: "chip-php" },
-];
-
-function TechIcon({ name }) {
-  if (name === "react") {
-    return (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="2.1" fill="#61dafb" />
-        <g fill="none" stroke="#61dafb" strokeWidth="1" strokeLinecap="round">
-          <ellipse cx="12" cy="12" rx="10.4" ry="4.1" />
-          <ellipse cx="12" cy="12" rx="10.4" ry="4.1" transform="rotate(60 12 12)" />
-          <ellipse cx="12" cy="12" rx="10.4" ry="4.1" transform="rotate(120 12 12)" />
-        </g>
-      </svg>
-    );
-  }
-
-  if (name === "vue") {
-    return (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M1.8 3.2h4.4L12 12.6l5.8-9.4h4.4L12 21.2 1.8 3.2Z" fill="#41b883" />
-        <path d="M6.2 3.2h2.6L12 8.6l3.2-5.4h2.6L12 14 6.2 3.2Z" fill="#35495e" />
-      </svg>
-    );
-  }
-
-  if (name === "js") {
-    return (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <rect x="1.5" y="1.5" width="21" height="21" rx="4" fill="#f7df1e" />
-        <text
-          x="12"
-          y="16.6"
-          textAnchor="middle"
-          fontFamily="Arial, sans-serif"
-          fontSize="10"
-          fontWeight="700"
-          fill="#131a24"
-        >
-          JS
-        </text>
-      </svg>
-    );
-  }
-
-  if (name === "node") {
-    return (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path
-          d="M12 2.2 20.7 7v10L12 21.8 3.3 17V7L12 2.2Z"
-          fill="none"
-          stroke="#7bd14a"
-          strokeWidth="1.5"
-          strokeLinejoin="round"
-        />
-        <text
-          x="12"
-          y="14.1"
-          textAnchor="middle"
-          fontFamily="Arial, sans-serif"
-          fontSize="5.2"
-          fontWeight="700"
-          fill="#9be36d"
-        >
-          node
-        </text>
-      </svg>
-    );
-  }
-
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden="true">
-      <ellipse
-        cx="12"
-        cy="12"
-        rx="10.6"
-        ry="6.2"
-        fill="rgba(99, 102, 241, 0.16)"
-        stroke="#8892bf"
-        strokeWidth="1.4"
-      />
-      <text
-        x="12"
-        y="14.2"
-        textAnchor="middle"
-        fontFamily="Arial, sans-serif"
-        fontSize="6"
-        fontWeight="700"
-        fill="#b9c6ff"
-      >
-        php
-      </text>
-    </svg>
-  );
-}
 
 export default function Home() {
   const [typed, setTyped] = useState(() =>
@@ -207,18 +106,13 @@ export default function Home() {
             <span className="portrait-ring portrait-ring--dashed" aria-hidden="true"></span>
             <span className="portrait-ring portrait-ring--inner" aria-hidden="true"></span>
 
-            <img
-              className="portrait-img"
-              src={portrait}
-              alt="Imanirumva Pacifique, full-stack developer"
-            />
-
-            <div className="tech-chips" aria-hidden="true">
-              {TECH.map((tech) => (
-                <span className={`tech-chip ${tech.className}`} key={tech.key}>
-                  <TechIcon name={tech.key} />
-                </span>
-              ))}
+            <div className="portrait-frame">
+              <img
+                className="portrait-img"
+                src={portrait}
+                alt="Imanirumva Pacifique, full-stack developer"
+              />
+              <span className="portrait-shade" aria-hidden="true"></span>
             </div>
           </div>
         </div>
@@ -248,11 +142,21 @@ export default function Home() {
           />
         </svg>
       </div>
+
+      {/* ------------------- Bottom shortcuts ------------------- */}
+      <div className="hero-controls">
+        <a className="hero-control hero-control--go" href="#about" aria-label="Go to the about section">
+          Go to
+        </a>
+        <a
+          className="hero-control hero-control--scroll"
+          href="#about"
+          aria-label="Scroll down to the about section"
+        >
+          <span className="hero-control-dot" aria-hidden="true"></span>
+          <i className="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </a>
+      </div>
     </div>
   );
 }
-// Purpose: module documentation
-// Note: reviewed for clarity
-// Format: normalized spacing
-// Structure: annotated
-// added line

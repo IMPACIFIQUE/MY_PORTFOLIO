@@ -15,13 +15,36 @@ const NAV_LINKS = [
 
 export default function Header() {
   const headerRef = useRef(null);
+  const sentinelRef = useRef(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [active, setActive] = useState("home");
   const [iconsReady, setIconsReady] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   // Keep track of the scroll position and of the section currently in view.
   useEffect(() => {
+    const header = headerRef.current;
+
+    // Apply the expanded state immediately to the DOM as well as to React,
+    // so the header reacts on the first scroll even before the next render.
+    const applyScrolled = (value) => {
+      if (header) header.classList.toggle("is-scrolled", value);
+      setScrolled(value);
+    };
+
+    const syncScrollState = () => {
+      const atTop =
+        window.scrollY <= 0 &&
+        document.documentElement.scrollTop <= 0 &&
+        document.body.scrollTop <= 0;
+
+      applyScrolled(!atTop);
+    };
+
     const syncHeader = () => {
+      // Floating pill only at the very top; full-width on any scroll.
+      syncScrollState();
+
       const marker = window.innerHeight * 0.34;
       let current = "home";
       let closestTop = -Infinity;
@@ -53,6 +76,8 @@ export default function Header() {
 
     syncHeader();
     window.addEventListener("scroll", syncHeader, { passive: true });
+    window.addEventListener("wheel", syncScrollState, { passive: true });
+    window.addEventListener("touchmove", syncScrollState, { passive: true });
     window.addEventListener("resize", syncHeader);
 
     // The intro loader hides the app at first, so re-measure once the header
@@ -60,10 +85,29 @@ export default function Header() {
     const resizeObserver = new ResizeObserver(syncHeader);
     if (headerRef.current) resizeObserver.observe(headerRef.current);
 
+    // A top-of-page sentinel is an extra trigger that fires on any scroll,
+    // including scrolls on the Home section, without waiting for the next
+    // scroll event tick.
+    const sentinel = sentinelRef.current;
+    let intersectionObserver;
+    if (sentinel && "IntersectionObserver" in window) {
+      intersectionObserver = new IntersectionObserver(
+        ([entry]) => {
+          const value = !entry.isIntersecting && window.scrollY > 0;
+          applyScrolled(value);
+        },
+        { threshold: 0 }
+      );
+      intersectionObserver.observe(sentinel);
+    }
+
     return () => {
       window.removeEventListener("scroll", syncHeader);
+      window.removeEventListener("wheel", syncScrollState);
+      window.removeEventListener("touchmove", syncScrollState);
       window.removeEventListener("resize", syncHeader);
       resizeObserver.disconnect();
+      intersectionObserver?.disconnect();
     };
   }, []);
 
@@ -133,80 +177,83 @@ export default function Header() {
   };
 
   return (
-    <header ref={headerRef} className="site-header">
-      <div className="header-inner">
-        <a
-          className="brand"
-          href="#home"
-          aria-label="Pacifique, back to top"
-          onClick={() => setMenuOpen(false)}
-        >
-          <span className="brand-mark" aria-hidden="true">
-            P
-          </span>
-          <span className="brand-name">Pacifique</span>
-        </a>
-
-        <nav
-          id="primary-navigation"
-          className={`pill-nav ${menuOpen ? "is-open" : ""} ${iconsReady ? "icons-ready" : ""}`}
-          aria-label="Primary navigation"
-        >
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.id}
-              href={`#${link.id}`}
-              className={active === link.id ? "is-active" : ""}
-              onClick={(event) => handleNavClick(event, link.id)}
-            >
-              <span className="nav-icon material-symbols-rounded" aria-hidden="true">
-                {link.icon}
-              </span>
-              <span className="nav-label">{link.label}</span>
-            </a>
-          ))}
-
+    <>
+      <span ref={sentinelRef} className="scroll-sentinel" aria-hidden="true" />
+      <header ref={headerRef} className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
+        <div className="header-inner">
           <a
-            className="pill-nav-cv"
-            href={cvFile}
-            download="IMANIRUMVA_Pacifique_CV.pdf"
+            className="brand"
+            href="#home"
+            aria-label="Pacifique, back to top"
             onClick={() => setMenuOpen(false)}
           >
-            <i className="fa-solid fa-download" aria-hidden="true"></i>
-            Download CV
-          </a>
-        </nav>
-
-        <div className="header-actions">
-          <a
-            className="cv-button"
-            href={cvFile}
-            download="IMANIRUMVA_Pacifique_CV.pdf"
-            aria-label="Download CV"
-          >
-            <i className="fa-solid fa-download" aria-hidden="true"></i>
-            <span>Download CV</span>
+            <span className="brand-mark" aria-hidden="true">
+              I
+            </span>
+            <span className="brand-name">Pacifique</span>
           </a>
 
-          <button
-            type="button"
-            className={`menu-toggle ${menuOpen ? "is-active" : ""}`}
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
-            aria-expanded={menuOpen}
-            aria-controls="primary-navigation"
-            onClick={() => setMenuOpen((open) => !open)}
+          <nav
+            id="primary-navigation"
+            className={`pill-nav ${menuOpen ? "is-open" : ""} ${iconsReady ? "icons-ready" : ""}`}
+            aria-label="Primary navigation"
           >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.id}
+                href={`#${link.id}`}
+                className={active === link.id ? "is-active" : ""}
+                onClick={(event) => handleNavClick(event, link.id)}
+              >
+                <span className="nav-icon material-symbols-rounded" aria-hidden="true">
+                  {link.icon}
+                </span>
+                <span className="nav-label">{link.label}</span>
+              </a>
+            ))}
+
+            <a
+              className="pill-nav-cv"
+              href={cvFile}
+              download="IMANIRUMVA_Pacifique_CV.pdf"
+              onClick={() => setMenuOpen(false)}
+            >
+              <i className="fa-solid fa-download" aria-hidden="true"></i>
+              Download CV
+            </a>
+          </nav>
+
+          <div className="header-actions">
+            <a
+              className="cv-button"
+              href={cvFile}
+              download="IMANIRUMVA_Pacifique_CV.pdf"
+              aria-label="Download CV"
+            >
+              <i className="fa-solid fa-download" aria-hidden="true"></i>
+              <span>Download CV</span>
+            </a>
+
+            <button
+              type="button"
+              className={`menu-toggle ${menuOpen ? "is-active" : ""}`}
+              aria-label={menuOpen ? "Close menu" : "Open menu"}
+              aria-expanded={menuOpen}
+              aria-controls="primary-navigation"
+              onClick={() => setMenuOpen((open) => !open)}
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
         </div>
-      </div>
 
-      {menuOpen && (
-        <div className="nav-scrim" aria-hidden="true" onClick={() => setMenuOpen(false)} />
-      )}
-    </header>
+        {menuOpen && (
+          <div className="nav-scrim" aria-hidden="true" onClick={() => setMenuOpen(false)} />
+        )}
+      </header>
+    </>
   );
 }
 // Purpose: module documentation

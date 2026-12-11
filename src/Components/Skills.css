@@ -9,7 +9,6 @@
 .skills-card {
   max-width: 1300px;
   width: 100%;
-  background: linear-gradient(160deg, rgba(32, 21, 64, 0.55), rgba(13, 7, 30, 0.55));
   backdrop-filter: blur(4px);
  padding: 5vh;
   transition: all 0.2s ease;
