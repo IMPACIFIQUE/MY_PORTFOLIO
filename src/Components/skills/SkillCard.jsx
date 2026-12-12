@@ -11,6 +11,15 @@ export default function SkillCard({ category, index }) {
     () => typeof IntersectionObserver === "undefined"
   );
 
+  // Each card fades in from a different edge: left, bottom, right, top.
+  const directions = [
+    { x: -70, y: 0 },
+    { x: 0, y: 65 },
+    { x: 70, y: 0 },
+    { x: 0, y: -65 },
+  ];
+  const from = directions[index % directions.length];
+
   useEffect(() => {
     if (typeof IntersectionObserver === "undefined") return undefined;
 
@@ -36,10 +45,10 @@ export default function SkillCard({ category, index }) {
     <motion.article
       ref={cardRef}
       className="skill-card"
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, ...from }}
+      whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.5, delay: index * 0.06, ease: "easeOut" }}
+      transition={{ duration: 0.55, delay: index * 0.07, ease: "easeOut" }}
     >
       <h3 className="skill-card__title">{category.title}</h3>
       <div className="skill-card__divider" aria-hidden="true" />
