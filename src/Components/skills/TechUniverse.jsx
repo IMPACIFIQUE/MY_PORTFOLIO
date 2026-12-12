@@ -1,12 +1,35 @@
+import { motion } from "framer-motion";
 import TechLogo from "./TechLogo.jsx";
 import { techLogos } from "./skillsData.js";
+
+// Fade the header in, then fade the logo cards in one after another.
+const fadeIn = {
+  hidden: { opacity: 0 },
+  visible: { opacity: 1, transition: { duration: 0.6, ease: "easeOut" } },
+};
+
+const logoGrid = {
+  hidden: {},
+  visible: {
+    transition: { staggerChildren: 0.05, delayChildren: 0.15 },
+  },
+};
 
 // The showcase panel with the tech logo grid.
 export default function TechUniverse() {
   return (
-    <section className="tech-universe" aria-labelledby="tech-universe-title">
+    <motion.section
+      className="tech-universe"
+      aria-labelledby="tech-universe-title"
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       <div className="tech-universe__inner">
-        <header className="tech-universe__header">
+        <motion.header
+          className="tech-universe__header"
+          variants={fadeIn}
+        >
           <h2 id="tech-universe-title" className="tech-universe__title">
             My Tech{" "}
             <span className="tech-universe__title-accent">Universe</span>
@@ -20,14 +43,14 @@ export default function TechUniverse() {
             <span className="tech-universe__divider-gem" />
             <span className="tech-universe__divider-line" />
           </div>
-        </header>
+        </motion.header>
 
-        <div className="tech-logo-grid">
+        <motion.div className="tech-logo-grid" variants={logoGrid}>
           {techLogos.map((tech) => (
             <TechLogo key={tech.name} tech={tech} />
           ))}
-        </div>
+        </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 }
