@@ -38,6 +38,9 @@
   background-position: right center;
   background-repeat: no-repeat;
   background-size: cover;
+  /* Match the Home hero: the artwork stays pinned to the viewport while the
+     page scrolls, and the next section slides up over (collapses) it. */
+  background-attachment: fixed;
   isolation: isolate;
 }
 
@@ -378,6 +381,14 @@
 }
 
 /* ----------------------- Responsive ----------------------- */
+
+@media (max-width: 1080px) {
+  .tech-universe {
+    /* Fixed backgrounds cause zoom/crop quirks on iOS, so let the artwork
+       scroll with the section on small screens. */
+    background-attachment: scroll;
+  }
+}
 
 @media (max-width: 1024px) {
   .tech-logo-grid {
