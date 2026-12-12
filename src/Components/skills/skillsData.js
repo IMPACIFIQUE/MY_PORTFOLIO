@@ -11,33 +11,20 @@ import {
   FaVuejs,
 } from "react-icons/fa";
 import {
-  SiActix,
-  SiAngular,
-  SiApachekafka,
-  SiCircleci,
-  SiCouchbase,
-  SiDart,
   SiDocker,
   SiDotnet,
   SiExpress,
-  SiFirebase,
-  SiFlutter,
   SiGithubactions,
   SiGooglecloud,
-  SiGraphql,
-  SiKubernetes,
   SiLaravel,
   SiMongodb,
   SiMysql,
-  SiNestjs,
   SiNextdotjs,
-  SiOpentelemetry,
   SiPostgresql,
   SiPostman,
-  SiRust,
   SiTailwindcss,
 } from "react-icons/si";
-import { TbApi, TbBrandAzure, TbBrandCSharp, TbCloudCog } from "react-icons/tb";
+import { TbApi, TbBrandAzure } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
 
 // ---------------------------------------------------------------------------
@@ -72,9 +59,6 @@ export const skillsData = [
       { name: "HTML5", value: 95, icon: FaHtml5, color: "#e34f26" },
       { name: "CSS3", value: 92, icon: FaCss3Alt, color: "#1572b6" },
       { name: "SQL", value: 80, icon: FaDatabase, color: "#38bdf8" },
-      { name: "Rust", value: 30, icon: SiRust, color: "#ce422b" },
-      { name: "Dart", value: 35, icon: SiDart, color: "#0175c2" },
-      { name: "C#", value: 35, icon: TbBrandCSharp, color: "#a179dc" },
     ],
   },
   {
@@ -89,8 +73,6 @@ export const skillsData = [
         color: "#38bdf8",
       },
       { name: "Next.js", value: 65, icon: SiNextdotjs, color: "#ffffff" },
-      { name: "Angular", value: 35, icon: SiAngular, color: "#dd0031" },
-      { name: "Flutter", value: 30, icon: SiFlutter, color: "#02569b" },
     ],
   },
   {
@@ -101,15 +83,12 @@ export const skillsData = [
       { name: "REST APIs", value: 80, icon: TbApi, color: "#a78bfa" },
       { name: "Laravel", value: 60, icon: SiLaravel, color: "#ff2d20" },
       { name: ".NET", value: 40, icon: SiDotnet, color: "#8b5cf6" },
-      { name: "NestJS", value: 45, icon: SiNestjs, color: "#e0234e" },
-      { name: "Actix Web", value: 20, icon: SiActix, color: "#94a3b8" },
     ],
   },
   {
     title: "Infrastructure",
     skills: [
       { name: "Docker", value: 55, icon: SiDocker, color: "#2496ed" },
-      { name: "Kubernetes", value: 40, icon: SiKubernetes, color: "#326ce5" },
       {
         name: "GitHub Actions",
         value: 55,
@@ -136,23 +115,6 @@ export const skillsData = [
       },
       { name: "MySQL", value: 75, icon: SiMysql, color: "#4479a1" },
       { name: "MongoDB", value: 50, icon: SiMongodb, color: "#47a248" },
-      { name: "Firestore", value: 40, icon: SiFirebase, color: "#ffca28" },
-      { name: "Couchbase", value: 25, icon: SiCouchbase, color: "#ea2328" },
-    ],
-  },
-  {
-    title: "Other Interests",
-    skills: [
-      { name: "CircleCI", value: 40, icon: SiCircleci, color: "#f8fafc" },
-      { name: "ServiceNow", value: 30, icon: TbCloudCog, color: "#62d84e" },
-      { name: "GraphQL", value: 50, icon: SiGraphql, color: "#e10098" },
-      { name: "Kafka", value: 35, icon: SiApachekafka, color: "#ffffff" },
-      {
-        name: "OpenTelemetry",
-        value: 30,
-        icon: SiOpentelemetry,
-        color: "#f5a800",
-      },
     ],
   },
   {
@@ -162,23 +124,6 @@ export const skillsData = [
       { name: "GitHub", value: 85, icon: FaGithub, color: "#ffffff" },
       { name: "VS Code", value: 90, icon: VscVscode, color: "#007acc" },
       { name: "Postman", value: 75, icon: SiPostman, color: "#ff6c37" },
-    ],
-  },
-  {
-    title: "Currently Learning",
-    skills: [
-      {
-        name: "PHP (advanced topics)",
-        value: 60,
-        icon: FaPhp,
-        color: "#777bb4",
-      },
-      {
-        name: "Database design",
-        value: 65,
-        icon: FaDatabase,
-        color: "#38bdf8",
-      },
     ],
   },
 ];
