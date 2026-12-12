@@ -474,4 +474,8 @@
 /* Note: reviewed for clarity */
 /* Format: normalized spacing */
 /* Structure: annotated */
-/* added line */
+/* added line */#projects.section {
+  padding-left: clamp(20px, 4.2vw, 64px);
+  padding-right: clamp(20px, 4.2vw, 64px);
+}
+
