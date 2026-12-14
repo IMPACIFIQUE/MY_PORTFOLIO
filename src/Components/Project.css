@@ -169,12 +169,11 @@
 }
 
 .project-card.project-card--media {
-  flex: 0 1 auto;
-  width: 60%;
-  height: 70vh;
+  height: auto;
   padding: 0;
   border: 0;
   border-radius: 12px;
+  aspect-ratio: 1672 / 941;
   background-color: #08051d;
   background-position: center;
   background-repeat: no-repeat;
@@ -739,10 +738,6 @@
   }
 
   .project-card.project-card--media {
-    flex: 0 0 auto;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1672 / 941;
     background-size: contain;
   }
 }
