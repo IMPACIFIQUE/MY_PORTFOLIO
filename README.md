@@ -8,12 +8,6 @@ Currently hosted in development mode.
 
 ## Sections
 
-- Home / Hero
-- About
-- Skills
-- Projects
-- Testimonials
-- Contact
 
 ## Getting Started
 
